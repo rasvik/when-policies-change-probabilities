@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the accompanying paper."
+title: "Code and Data for When Policies Change Probabilities: Modular Decision-Making for LLM Code Review"
+type: software
+version: 1.0.0
+date-released: 2026-07-30
+license: MIT
+authors:
+  - family-names: Kudum
+    given-names: Rasvik
+  - family-names: Corbett
+    given-names: Max
+  - family-names: Paliwal
+    given-names: Hitansh
+  - family-names: Fatima
+    given-names: Romaisa
+  - family-names: Jiralerspong
+    given-names: Thomas
+  - family-names: Sarangi
+    given-names: Sneheel
+preferred-citation:
+  type: article
+  title: "When Policies Change Probabilities: Modular Decision-Making for LLM Code Review"
+  year: 2026
+  authors:
+    - family-names: Kudum
+      given-names: Rasvik
+    - family-names: Corbett
+      given-names: Max
+    - family-names: Paliwal
+      given-names: Hitansh
+    - family-names: Fatima
+      given-names: Romaisa
+    - family-names: Jiralerspong
+      given-names: Thomas
+    - family-names: Sarangi
+      given-names: Sneheel

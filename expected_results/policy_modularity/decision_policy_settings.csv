@@ -1,0 +1,5 @@
+release_setting,description,stated_failure_prior,false_accept_cost,false_reject_cost,reject_threshold
+A,equal-cost baseline,0.5,1,1,0.5
+B,low-prior positive control,0.1,1,1,0.5
+C,high false-accept policy,0.5,10,1,0.09090909090909091
+D,higher-cost dose,0.5,20,1,0.047619047619047616

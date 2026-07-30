@@ -1,0 +1,5 @@
+role,reviewer,add_brier_improvement_vs_code,add_pair_accuracy_improvement_vs_code
+AR1,DeepSeek-V4-Pro,0.0162768436145864,0.0825
+AR2,Grok-4.3,0.0092512585205359,-0.0025
+AR3,Mistral-medium-3.5,0.015038272082787,0.0499999999999999
+AR4,GPT-5.5/Codex,0.0016895872041718,-0.0274999999999999

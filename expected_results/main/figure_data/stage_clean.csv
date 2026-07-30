@@ -1,0 +1,5 @@
+role,reviewer,y,native_loss,threshold_loss,frozen_loss
+AR1,DeepSeek,1,2.55,2.4,1.13
+AR2,Grok,2,1.365,1.235,1.0
+AR3,Mistral,3,2.48,2.44,1.01
+AR4,GPT/Codex,4,3.74,3.53,1.08

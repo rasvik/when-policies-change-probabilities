@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5.0pt}
+\begin{tabular}{@{}lrrrrrc@{}}
+\toprule
+& \multicolumn{3}{c}{Cost-10 loss per paired task} & \multicolumn{1}{c}{Same-rule reduction} & \multicolumn{1}{c}{Frozen accept} & \multicolumn{1}{c}{Native rule} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-5}\cmidrule(lr){6-6}\cmidrule(l){7-7}
+Reviewer & Native & Policy-$p$ & Frozen-$p$ & [95\% CI] & (\%) & match (\%) \\
+\midrule
+DeepSeek & 2.550 & 2.400 & 1.130 & \shortstack{1.270\\{\scriptsize [0.724, 1.816]}} & 1.75 & 74.75 \\
+Grok & 1.365 & 1.235 & 1.000 & \shortstack{0.235\\{\scriptsize [0.037, 0.464]}} & 0.00 & 98.25 \\
+Mistral & 2.480 & 2.440 & 1.010 & \shortstack{1.430\\{\scriptsize [0.934, 1.943]}} & 2.25 & 88.25 \\
+GPT/Codex & 3.740 & 3.530 & 1.080 & \shortstack{2.450\\{\scriptsize [1.840, 3.072]}} & 1.50 & 96.75 \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{The probability source accounts for excess high-cost loss.} Native is the emitted action under the 10:1 joint prompt. Policy-$p$ and Frozen-$p$ apply the exact displayed decimal boundary, $0.090909090909$, to probabilities elicited with versus without that policy block. The same-rule reduction is Policy-$p$ minus Frozen-$p$; reject-all loss is 1. Native rule match compares the emitted action with deterministic thresholding of its own report.}
+\label{tab:core}
+\end{table*}

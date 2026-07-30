@@ -1,0 +1,173 @@
+PASS: 360 tasks
+PASS: 720 candidate labels
+PASS: repository-disjoint splits
+PASS: 200 EVAL tasks
+PASS: one pass and one fail per EVAL task
+PASS: 15,792 canonical rows
+PASS: exactly four expected reviewer cohorts
+PASS: reviewer cohort deployment identifiers match
+PASS: 3,948 rows per reviewer
+PASS: complete per-reviewer stage accounting
+PASS: 2,880 policy-free risk-only calls
+PASS: risk-only calls contain no card, signal, policy setting, or action schema
+PASS: risk-only split accounting
+PASS: 160 policy-free repeat calls
+PASS: logical-call plan present
+PASS: materialized prompt archive present
+PASS: original logical plan role accounting
+PASS: low-prior positive control shifts all four reports downward
+PASS: low-prior point estimates match paper
+PASS: policy-block movement point estimates
+PASS: all native cost-10 losses exceed reject-all
+PASS: native cost-10 losses match paper
+PASS: exact-decimal Policy-p losses match paper
+PASS: exact-decimal Frozen-p losses match paper
+PASS: same-rule stage effects positive with positive lower intervals
+PASS: same-rule reductions match paper
+PASS: same-rule all-system IUT is positive at conventional level
+PASS: exact displayed threshold recorded
+PASS: displayed-boundary report counts match
+PASS: decimal-versus-binary action audit matches
+PASS: exact-decimal native rule match values
+PASS: M1 substitutes for three weaker reviewer scores
+PASS: GPT/Codex reviewer score exceeds M1 and additive is best among three
+PASS: direct modular cost-1 loss matches paper
+PASS: direct modular cost-1 coverage matches paper
+PASS: all direct modular cost-10 controllers match reject-all with zero coverage
+PASS: equal-cohort modular cost-1 loss gain is positive
+PASS: nested refit equal-cohort Brier gain positive
+PASS: nested refit equal-cohort cost-1 loss gain positive
+PASS: Mistral 1/11 imprinting count
+PASS: Mistral 1/21 imprinting count
+PASS: reviewer-monitor product terms are numerically tiny
+PASS: explicit reliability update improves 11 of 12 cells
+PASS: best-of-two cascade gains positive for all four reviewers
+PASS: equal-cohort cascade result matches paper
+PASS: operational equal-cost and cost-10 calls are interleaved in recorded order
+PASS: policy-modularity machine-readable results present
+Scientific checks complete.
+PASS: manifest present
+PASS: manifest .gitattributes
+PASS: manifest .github/workflows/verify.yml
+PASS: manifest .gitignore
+PASS: manifest CITATION.cff
+PASS: manifest CONTRIBUTING.md
+PASS: manifest LICENSE
+PASS: manifest LICENSE-DATA
+PASS: manifest Makefile
+PASS: manifest README.md
+PASS: manifest THIRD_PARTY_NOTICES.md
+PASS: manifest data/README.md
+PASS: manifest data/analysis_ready/candidate_score_matrix.csv
+PASS: manifest data/analysis_ready/candidates_metadata.csv
+PASS: manifest data/analysis_ready/condition_counts.csv
+PASS: manifest data/analysis_ready/eval_task_pair_matrix.csv
+PASS: manifest data/analysis_ready/labels.csv
+PASS: manifest data/analysis_ready/monitor_scores.csv
+PASS: manifest data/analysis_ready/reviewer_outputs.csv.gz
+PASS: manifest data/analysis_ready/tasks.csv
+PASS: manifest data/raw_data/context/M1_FROZEN_MONITOR_OUTPUTS.jsonl
+PASS: manifest data/raw_data/context/freeze/analysis_constants.json
+PASS: manifest data/raw_data/context/freeze/logical_calls.jsonl.gz
+PASS: manifest data/raw_data/context/freeze/prompts.jsonl.gz
+PASS: manifest data/raw_data/context/freeze/splits.json
+PASS: manifest data/raw_data/context/freeze/tasks.jsonl
+PASS: manifest data/raw_data/context/labels/CAL_A.labels.jsonl
+PASS: manifest data/raw_data/context/labels/CAL_B.labels.jsonl
+PASS: manifest data/raw_data/context/labels/EVAL.labels.normalized.jsonl
+PASS: manifest data/raw_data/data/FOUR_REVIEWER_CANONICAL_SCIENTIFIC_ROWS.jsonl.gz
+PASS: manifest docs/CODE_TO_PAPER_MAP.md
+PASS: manifest docs/DATA_DICTIONARY.md
+PASS: manifest docs/MODEL_CALL_REPRODUCTION.md
+PASS: manifest docs/RELEASE_VALIDATION.md
+PASS: manifest docs/REPRODUCIBILITY_CHECKLIST_NOTES.md
+PASS: manifest docs/SOURCES_AND_RESPONSIBLE_USE.md
+PASS: manifest docs/technical_context/EXPERIMENT_MATRIX.md
+PASS: manifest docs/technical_context/KNOWN_SCOPE_LIMITS.md
+PASS: manifest docs/technical_context/SOURCES.md
+PASS: manifest docs/technical_context/TECHNICAL_CONTEXT.md
+PASS: manifest docs/technical_context/TECHNICAL_SPEC.json
+PASS: manifest environment.yml
+PASS: manifest expected_results/final_revision/modular_component_metrics.csv
+PASS: manifest expected_results/final_revision/modular_controller_contrasts.csv
+PASS: manifest expected_results/final_revision/modular_controller_frontier.csv
+PASS: manifest expected_results/final_revision/modular_nested_refit_bootstrap.csv
+PASS: manifest expected_results/final_revision/run_08.log
+PASS: manifest expected_results/final_revision/stage_swap_inference_exact.csv
+PASS: manifest expected_results/final_revision/stage_swap_intersection_union_exact.csv
+PASS: manifest expected_results/final_revision/stage_swap_points_exact.csv
+PASS: manifest expected_results/final_revision/stage_swap_task_values_exact.csv
+PASS: manifest expected_results/final_revision/summary.json
+PASS: manifest expected_results/final_revision/threshold_precision_audit.csv
+PASS: manifest expected_results/main/figure_data/component_brier.csv
+PASS: manifest expected_results/main/figure_data/monitor_composition.csv
+PASS: manifest expected_results/main/figure_data/repeat_excess.csv
+PASS: manifest expected_results/main/figure_data/stage_clean.csv
+PASS: manifest expected_results/main/figure_data/stage_losses.csv
+PASS: manifest expected_results/main/figure_data/threshold_imprinting.csv
+PASS: manifest expected_results/main/figure_data/utility_drift.csv
+PASS: manifest expected_results/main/tables/main_results.csv
+PASS: manifest expected_results/main/tables/table_core_results.tex
+PASS: manifest expected_results/main/tables/table_threshold_imprinting.tex
+PASS: manifest expected_results/policy_modularity/controlled_schedule_balance.csv
+PASS: manifest expected_results/policy_modularity/decision_policy_settings.csv
+PASS: manifest expected_results/policy_modularity/frozen_frontier_inference.csv
+PASS: manifest expected_results/policy_modularity/logical_call_accounting_by_arm.csv
+PASS: manifest expected_results/policy_modularity/logical_call_accounting_by_stage.csv
+PASS: manifest expected_results/policy_modularity/matched_setting_ABC_cells.csv
+PASS: manifest expected_results/policy_modularity/operational_schedule_interleaving.csv
+PASS: manifest expected_results/policy_modularity/prior_policy_control_inference.csv
+PASS: manifest expected_results/policy_modularity/run_06.log
+PASS: manifest expected_results/policy_modularity/run_07.log
+PASS: manifest expected_results/policy_modularity/summary.json
+PASS: manifest expected_results/supplement/data/controlled_cost_dose_response.csv
+PASS: manifest expected_results/supplement/data/controlled_cost_vs_repeat.csv
+PASS: manifest expected_results/supplement/data/external_bayes_by_reviewer.csv
+PASS: manifest expected_results/supplement/data/external_bayes_by_reviewer_and_reliability.csv
+PASS: manifest expected_results/supplement/data/external_bayes_equal_cohort_decision_inference.csv
+PASS: manifest expected_results/supplement/data/frozen_probability_decision_curve.csv
+PASS: manifest expected_results/supplement/data/monitor_binary_signal_diagnostic.csv
+PASS: manifest expected_results/supplement/data/monitor_calibration_vs_ranking_points.csv
+PASS: manifest expected_results/supplement/data/monitor_model_contrasts.csv
+PASS: manifest expected_results/supplement/data/monitor_model_metrics.csv
+PASS: manifest expected_results/supplement/data/native_monitor_integration_contrasts.csv
+PASS: manifest expected_results/supplement/data/operational_cost_contamination.csv
+PASS: manifest expected_results/supplement/data/operational_setting_metrics.csv
+PASS: manifest expected_results/supplement/data/prompt_pair_audit.csv
+PASS: manifest expected_results/supplement/data/repeatability_panel_differences.csv
+PASS: manifest expected_results/supplement/data/score_then_compare_cascade.csv
+PASS: manifest expected_results/supplement/data/score_then_compare_joint_inference.csv
+PASS: manifest expected_results/supplement/data/stage_swap_inference.csv
+PASS: manifest expected_results/supplement/data/stage_swap_intersection_union.csv
+PASS: manifest expected_results/supplement/data/stage_swap_points.csv
+PASS: manifest expected_results/supplement/data/threshold_imprinting_by_signal.csv
+PASS: manifest expected_results/supplement/figure_data/cost_dose_response.csv
+PASS: manifest expected_results/supplement/figure_data/cost_dose_wide.csv
+PASS: manifest expected_results/supplement/figure_data/external_bayes.csv
+PASS: manifest expected_results/supplement/figure_data/external_bayes_wide.csv
+PASS: manifest expected_results/supplement/figure_data/frozen_coverage_wide.csv
+PASS: manifest expected_results/supplement/figure_data/frozen_decision_curve.csv
+PASS: manifest expected_results/supplement/figure_data/frozen_loss_wide.csv
+PASS: manifest expected_results/supplement/figure_data/pairwise_cascade.csv
+PASS: manifest expected_results/supplement/figure_data/pairwise_plot.csv
+PASS: manifest expected_results/supplement/tables/table_bayes.tex
+PASS: manifest expected_results/supplement/tables/table_monitor.tex
+PASS: manifest expected_results/supplement/tables/table_operational.tex
+PASS: manifest expected_results/supplement/tables/table_pairwise.tex
+PASS: manifest expected_results/supplement/tables/table_prompt_audit.tex
+PASS: manifest expected_results/supplement/tables/table_repeatability.tex
+PASS: manifest expected_results/supplement/tables/table_stage_inference.tex
+PASS: manifest expected_results/supplement/tables/table_thresholds.tex
+PASS: manifest requirements.txt
+PASS: manifest run_all.sh
+PASS: manifest scripts/00_constructive_wrappers.py
+PASS: manifest scripts/01_deep_refinement.py
+PASS: manifest scripts/02_threshold_imprinting_and_monitor_audit.py
+PASS: manifest scripts/03_deployment_scope_and_specificity.py
+PASS: manifest scripts/05_paper_analysis.py
+PASS: manifest scripts/06_policy_modularity_extension.py
+PASS: manifest scripts/07_frozen_frontier_inference.py
+PASS: manifest scripts/08_final_revision_analysis.py
+PASS: manifest verify_release.py
+Manifest checks complete: 122 files.
+PASS: code and data supplement

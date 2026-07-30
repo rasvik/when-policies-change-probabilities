@@ -1,0 +1,5 @@
+role_id,reviewer,calls,equal_cost_calls,cost10_calls,setting_runs,max_same_setting_run,first_setting,last_setting
+AR1,DeepSeek-V4-Pro,800,400,400,407,8,A,A
+AR2,Grok-4.3,800,400,400,413,10,C,C
+AR3,Mistral-medium-3.5,800,400,400,413,9,C,C
+AR4,GPT-5.5/Codex,800,400,400,407,8,A,A

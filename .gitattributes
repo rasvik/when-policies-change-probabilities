@@ -1,0 +1,7 @@
+* text=auto
+*.gz binary
+*.pdf binary
+*.png binary
+*.csv linguist-generated=true
+data/** linguist-generated=true
+expected_results/** linguist-generated=true

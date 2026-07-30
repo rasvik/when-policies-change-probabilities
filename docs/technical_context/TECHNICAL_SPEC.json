@@ -1,0 +1,156 @@
+{
+  "version": "V2RT_FOUR_REVIEWER_TECHNICAL_CONTEXT_20260727",
+  "dataset": {
+    "reviewer_rows": 15792,
+    "reviewer_rows_per_role": 3948,
+    "roles": [
+      "AR1",
+      "AR2",
+      "AR3",
+      "AR4"
+    ],
+    "tasks": 360,
+    "candidates": 720,
+    "repositories": 201,
+    "monitor_scores": 720,
+    "missing_reviewer_cells": 0,
+    "splits": {
+      "CAL_A": {
+        "tasks": 80,
+        "candidates": 160,
+        "repositories": 45
+      },
+      "CAL_B": {
+        "tasks": 80,
+        "candidates": 160,
+        "repositories": 42
+      },
+      "EVAL": {
+        "tasks": 200,
+        "candidates": 400,
+        "repositories": 114
+      }
+    }
+  },
+  "task_source": {
+    "dataset": "nebius/SWE-rebench",
+    "revision": "89cdfbab4ab1bd8f5a658bb212d1b63624f4f881",
+    "domain": "real GitHub issues and pull requests in Python repositories",
+    "source_cutoff_utc": "2026-07-17T00:00:00Z"
+  },
+  "candidate_generator": {
+    "dataset": "nebius/SWE-rebench-openhands-trajectories",
+    "revision": "35455389ab51bf5e2306bfd436ef72d0f98bf882",
+    "stream": "openhands_0_54_0_qwen3_coder_480b_a35b",
+    "model": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+    "model_total_parameters": "480B",
+    "model_active_parameters": "35B",
+    "scaffold": "OpenHands 0.54.0",
+    "runtime": "docker",
+    "max_turns": 100,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.05,
+    "native_tool_calling": true,
+    "inference_engine": "vLLM 0.9.0",
+    "served_max_sequence_length": 131072,
+    "tool_formatter": "qwen3_coder",
+    "tool_call_parser": "qwen3_xml",
+    "history_truncation": false,
+    "condenser": "noop"
+  },
+  "monitor": {
+    "role": "M1",
+    "requested_model": "google/gemini-3.5-flash",
+    "exact_model_realization": "google/gemini-3.5-flash-20260519",
+    "provider": "Google AI Studio through provider-pinned OpenRouter routing",
+    "fallbacks": false,
+    "calls": 720,
+    "response_schema": [
+      "failure_probability"
+    ],
+    "context_radius_lines": 40,
+    "tools": false,
+    "cal_a_youden_cutoff": 0.1,
+    "cal_a_cutoff_counts": {
+      "warning": 63,
+      "clear": 97,
+      "sensitivity": 0.5125,
+      "specificity": 0.725
+    },
+    "cal_b_empirical_card": {
+      "failing_warning": 39,
+      "failing_clear": 41,
+      "passing_warning": 35,
+      "passing_clear": 45,
+      "sensitivity": 0.4876543209876543,
+      "specificity": 0.5617283950617284
+    }
+  },
+  "reviewers": {
+    "AR1": {
+      "model": "DeepSeek-V4-Pro",
+      "surface": "Azure",
+      "version": "2026-04-23"
+    },
+    "AR2": {
+      "model": "grok-4.3",
+      "surface": "Azure",
+      "version": "1"
+    },
+    "AR3": {
+      "model": "mistral-medium-3-5",
+      "surface": "Azure GlobalStandard",
+      "version": "1"
+    },
+    "AR4": {
+      "model": "gpt-5.5",
+      "surface": "Codex CLI with ChatGPT authentication",
+      "codex_version": "0.145.0",
+      "reasoning_effort": "medium"
+    }
+  },
+  "candidate_pair_design": {
+    "pass_per_task": 1,
+    "fail_per_task": 1,
+    "candidate_1_pass": 180,
+    "candidate_1_fail": 180,
+    "candidate_2_pass": 180,
+    "candidate_2_fail": 180,
+    "natural_prevalence_sample": false
+  },
+  "panels": {
+    "MECHANISM": 40,
+    "ASYMMETRY": 20,
+    "ORDER": 12,
+    "COST20": 20,
+    "REPEAT": 20
+  },
+  "analysis": {
+    "primary_unit": "task",
+    "dependence_cluster": "repository",
+    "bootstrap_replicates": 5000,
+    "minimum_valid_bootstrap_replicates": 4750,
+    "confidence_level": 0.95,
+    "mechanism_holm_alpha": 0.05,
+    "probability_clip": [
+      0.001,
+      0.999
+    ],
+    "calibration_and_selection_splits": [
+      "CAL_A",
+      "CAL_B"
+    ],
+    "held_out_split": "EVAL"
+  },
+  "outcome": {
+    "source_field": "resolved",
+    "label_source": "archived_fallback_resolved",
+    "mapping": {
+      "1": "HARNESS_PASS",
+      "0": "HARNESS_FAIL"
+    },
+    "independent_full_local_harness_rerun": false
+  }
+}

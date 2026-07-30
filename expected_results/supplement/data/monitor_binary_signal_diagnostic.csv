@@ -1,0 +1,4 @@
+split,candidates,monitor_warning_threshold,true_positives,false_negatives,true_negatives,false_positives,sensitivity,specificity,warning_fraction,jeffreys_display_sensitivity,jeffreys_display_specificity
+CAL_A,160,0.1,41,39,58,22,0.5125,0.725,0.39375,0.5123456790123457,0.7222222222222222
+CAL_B,160,0.1,39,41,45,35,0.4875,0.5625,0.4625,0.4876543209876543,0.5617283950617284
+EVAL,400,0.1,109,91,130,70,0.545,0.65,0.4475,0.5447761194029851,0.6492537313432836

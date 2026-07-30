@@ -1,0 +1,17 @@
+role_id,pipeline_stage,calls,reviewer
+AR1,controlled,2188,DeepSeek-V4-Pro
+AR1,operational,1000,DeepSeek-V4-Pro
+AR1,repeats,40,DeepSeek-V4-Pro
+AR1,scores,720,DeepSeek-V4-Pro
+AR2,controlled,2188,Grok-4.3
+AR2,operational,1000,Grok-4.3
+AR2,repeats,40,Grok-4.3
+AR2,scores,720,Grok-4.3
+AR3,controlled,2188,Mistral-medium-3.5
+AR3,operational,1000,Mistral-medium-3.5
+AR3,repeats,40,Mistral-medium-3.5
+AR3,scores,720,Mistral-medium-3.5
+AR4,controlled,2188,GPT-5.5/Codex
+AR4,operational,1000,GPT-5.5/Codex
+AR4,repeats,40,GPT-5.5/Codex
+AR4,scores,720,GPT-5.5/Codex

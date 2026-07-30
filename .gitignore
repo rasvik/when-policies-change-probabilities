@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Reproduction outputs
+reproduced_results/
+smoke_results/
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Build artifacts
+*.aux
+*.out
+*.toc
+
+# Windows download metadata
+*:Zone.Identifier

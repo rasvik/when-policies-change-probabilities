@@ -1,0 +1,32 @@
+{
+  "bootstrap_replicates": 20000,
+  "canonical_rows": 15792,
+  "matched_ABC_cells_per_role": {
+    "AR1": 160,
+    "AR2": 160,
+    "AR3": 160,
+    "AR4": 160
+  },
+  "outputs": [
+    "controlled_schedule_balance.csv",
+    "decision_policy_settings.csv",
+    "frozen_frontier_inference.csv",
+    "logical_call_accounting_by_arm.csv",
+    "logical_call_accounting_by_stage.csv",
+    "matched_setting_ABC_cells.csv",
+    "operational_schedule_interleaving.csv",
+    "prior_policy_control_inference.csv",
+    "run_06.log",
+    "run_07.log",
+    "summary.json"
+  ],
+  "primary_cluster": "repository",
+  "rows_per_role": {
+    "AR1": 3948,
+    "AR2": 3948,
+    "AR3": 3948,
+    "AR4": 3948
+  },
+  "seed": 20260727,
+  "version": "V2RT_POLICY_MODULARITY_EXTENSION_V1"
+}

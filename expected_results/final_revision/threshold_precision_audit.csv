@@ -1,0 +1,5 @@
+role,reviewer,displayed_threshold,binary_float_threshold,exact_boundary_reports_cost10,actions_changed_by_exact_decimal_comparison,native_rule_match_cost10
+AR1,DeepSeek-V4-Pro,0.090909090909,0.09090909090909091,4,4,0.7475
+AR2,Grok-4.3,0.090909090909,0.09090909090909091,0,0,0.9825
+AR3,Mistral-medium-3.5,0.090909090909,0.09090909090909091,55,66,0.8825
+AR4,GPT-5.5/Codex,0.090909090909,0.09090909090909091,0,0,0.9675

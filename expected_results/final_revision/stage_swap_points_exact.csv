@@ -1,0 +1,17 @@
+role,reviewer,system,per_task_loss,accept_fraction,false_accept_candidates,true_accept_candidates
+AR1,DeepSeek-V4-Pro,native_C,2.55,0.1875,35,40
+AR1,DeepSeek-V4-Pro,threshold_p_C,2.4,0.18,32,40
+AR1,DeepSeek-V4-Pro,frozen_p_A,1.13,0.0175,3,4
+AR1,DeepSeek-V4-Pro,reject_all,1.0,0.0,0,0
+AR2,Grok-4.3,native_C,1.365,0.0375,8,7
+AR2,Grok-4.3,threshold_p_C,1.235,0.02,5,3
+AR2,Grok-4.3,frozen_p_A,1.0,0.0,0,0
+AR2,Grok-4.3,reject_all,1.0,0.0,0,0
+AR3,Mistral-medium-3.5,native_C,2.48,0.1675,33,34
+AR3,Mistral-medium-3.5,threshold_p_C,2.44,0.16,32,32
+AR3,Mistral-medium-3.5,frozen_p_A,1.01,0.0225,1,8
+AR3,Mistral-medium-3.5,reject_all,1.0,0.0,0,0
+AR4,GPT-5.5/Codex,native_C,3.74,0.39,64,92
+AR4,GPT-5.5/Codex,threshold_p_C,3.53,0.3575,59,84
+AR4,GPT-5.5/Codex,frozen_p_A,1.08,0.015,2,4
+AR4,GPT-5.5/Codex,reject_all,1.0,0.0,0,0
